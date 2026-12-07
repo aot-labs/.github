@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="master/aot-logo.svg" width="160" alt="AoT logo">
+  <img src="logo/aot-logo-app-icon-460.png" width="140" alt="AoT logo">
 </p>
 
 <h1 align="center">AoT — Agent of Things</h1>
@@ -41,10 +41,19 @@ AoT/
 
 ## Dùng nhanh
 
-**README trên GitHub** — chép `master/aot-logo.svg` vào repo (ví dụ `docs/assets/`):
+**README trên GitHub** — chép `logo/aot-logo-app-icon-460.png` vào repo (ví dụ `docs/assets/`). Bản này có ô nền Ink riêng nên rõ trên cả giao diện sáng lẫn tối:
 
 ```html
-<p align="center"><img src="docs/assets/aot-logo.svg" width="160" alt="AoT"></p>
+<p align="center"><img src="docs/assets/aot-logo-app-icon-460.png" width="140" alt="AoT"></p>
+```
+
+Muốn dùng logo không có ô nền thì phải tách hai bản theo giao diện, nếu không bản Ink sẽ chìm trên nền tối:
+
+```html
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/aot-logo-white.svg">
+  <img src="docs/assets/aot-logo-black.svg" width="140" alt="AoT">
+</picture>
 ```
 
 **Avatar GitHub org `aot-labs`** — tải lên `logo/aot-avatar-github-460.png` ở *Settings → Profile picture*.

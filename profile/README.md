@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/aot-labs/.github/raw/main/logo/aot-logo-white-460.png">
-    <img src="https://github.com/aot-labs/.github/raw/main/logo/aot-logo-black-460.png" width="140" alt="AoT logo">
-  </picture>
+  <img src="https://github.com/aot-labs/.github/raw/main/logo/aot-logo-app-icon-460.png" width="140" alt="AoT logo">
 </p>
 
 <h1 align="center">AoT — Agent of Things</h1>
