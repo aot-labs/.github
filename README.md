@@ -26,6 +26,7 @@ AoT/
 ├── logo/            Biến thể logo: đen, trắng, Amber, app icon, avatar — SVG + PNG 256/460/1024
 ├── web/             Favicon + icon PWA + site.webmanifest + head-snippet.html cho aot.ap.vn
 ├── wordmark/        Chữ AoT: đen, trắng, Amber — SVG + PNG 1200 px
+├── profile/         README.md hiển thị trên trang github.com/aot-labs
 ├── HUONG-DAN.md     Hướng dẫn sử dụng chi tiết (màu, kích thước tối thiểu, khoảng trống, điều cấm)
 └── preview.html     Trang xem trước tất cả các bản
 ```
