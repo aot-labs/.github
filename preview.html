@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AoT logo</title>
+<link rel="icon" href="web/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="web/favicon.ico" sizes="48x48">
+<style>
+  :root { --bg:#f5f4f0; --ink:#121417; --amber:#F2A93B; --muted:#6b6b6b; --card:#fff; --line:#e3e2dd; --radius:16px; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.55 system-ui,"Segoe UI",sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:1080px; margin:0 auto; padding:56px 28px 96px; }
+  code { font:13px ui-monospace,Consolas,monospace; background:#ebe9e3; padding:1px 5px; border-radius:4px; }
+
+  header { display:grid; grid-template-columns:auto 1fr; gap:28px; align-items:center; margin-bottom:40px; }
+  header img { width:96px; height:96px; }
+  h1 { font-size:32px; line-height:1.15; margin:0 0 8px; letter-spacing:-.01em; }
+  .lead { color:var(--muted); margin:0; max-width:68ch; }
+
+  h2 { font-size:12px; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); margin:56px 0 14px; font-weight:600; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); }
+  .on-ink { background:var(--ink); border-color:var(--ink); color:#e9e9e9; }
+  .cap { font-size:12px; color:var(--muted); }
+  .on-ink .cap { color:#9a9a9a; }
+
+  /* hero */
+  .hero { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .hero .card { aspect-ratio:1/1; display:grid; place-items:center; position:relative; }
+  .hero .card img { width:58%; height:auto; }
+  .hero .cap { position:absolute; left:20px; bottom:16px; }
+
+  /* variants */
+  .variants { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .variants .card { padding:28px 20px 18px; display:flex; flex-direction:column; align-items:center; gap:14px; }
+  .variants .art { width:150px; height:150px; display:grid; place-items:center; }
+  .variants .art img { width:100%; height:100%; }
+  .variants .art.avatar img { border-radius:50%; }
+
+  /* small sizes */
+  .small { display:grid; grid-template-columns:1.2fr 1fr; gap:16px; }
+  .ladder { padding:28px; display:flex; align-items:flex-end; justify-content:space-around; gap:20px; }
+  .ladder figure { margin:0; display:flex; flex-direction:column; align-items:center; gap:10px; }
+  .ladder .s64 { width:64px; height:64px; }
+  .ladder .s48 { width:48px; height:48px; }
+  .ladder .s32 { width:32px; height:32px; }
+  .ladder .s16 { width:16px; height:16px; }
+  .tabs { padding:28px; display:flex; flex-direction:column; gap:18px; justify-content:center; }
+  .browser { border-radius:10px; overflow:hidden; border:1px solid var(--line); }
+  .browser .strip { display:flex; align-items:flex-end; gap:6px; padding:8px 10px 0; background:#dfe1e5; }
+  .browser .tab { display:flex; align-items:center; gap:8px; padding:8px 14px; font-size:13px; border-radius:8px 8px 0 0; background:#fff; color:#202124; min-width:180px; }
+  .browser .tab.inactive { background:transparent; color:#5f6368; min-width:0; }
+  .browser .tab img { width:16px; height:16px; flex:none; }
+  .browser .bar { background:#fff; padding:8px 12px; font-size:12px; color:#5f6368; border-top:1px solid #eee; }
+
+  /* colours */
+  .swatches { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+  .sw { overflow:hidden; }
+  .sw .chip { height:110px; }
+  .sw .chip.white { background:#fff; border-bottom:1px solid var(--line); }
+  .sw p { margin:0; padding:12px 16px 14px; font-size:13px; }
+  .sw b { font-size:14px; }
+
+  /* readme */
+  .readme { background:#0d1117; border:1px solid #30363d; border-radius:var(--radius); overflow:hidden; color:#e6edf3; }
+  .readme .path { padding:12px 18px; border-bottom:1px solid #30363d; font:13px ui-monospace,Consolas,monospace; color:#8b949e; }
+  .readme .body { padding:40px 24px 36px; text-align:center; }
+  .readme .body img { width:140px; height:140px; }
+  .readme h3 { margin:18px 0 4px; font-size:24px; }
+  .readme p { margin:0; color:#8b949e; }
+
+  @media (max-width:760px) {
+    header { grid-template-columns:1fr; }
+    .hero, .small { grid-template-columns:1fr; }
+    .variants, .swatches { grid-template-columns:1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="master/aot-logo.svg" alt="AoT">
+    <div>
+      <h1>AoT — Agent of Things</h1>
+      <p class="lead">Logo cho <b>aot-labs/aot-hq</b> và <b>aot.ap.vn</b>. Con chip IoT như một màn hình terminal: dấu nhắc <code>&gt;_</code> của agent ở trên, chữ AoT ở dưới. Chữ A vẽ như đồ thị (đỉnh đặc là agent, chân rỗng là thiết bị), chữ o có chấm agent, đường bus nối A → o → T.</p>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="card"><img src="master/aot-logo.svg" alt="AoT logo màu Ink"><span class="cap">Logo chính · Ink</span></div>
+    <div class="card on-ink"><img src="logo/aot-logo-mono-f2a93b.svg" alt="AoT logo màu Amber"><span class="cap">Amber trên nền Ink</span></div>
+  </section>
+
+  <h2>Biến thể</h2>
+  <section class="variants">
+    <div class="card"><div class="art"><img src="logo/aot-logo-black.svg" alt=""></div><span class="cap">Đen · in một màu</span></div>
+    <div class="card on-ink"><div class="art"><img src="logo/aot-logo-white.svg" alt=""></div><span class="cap">Trắng · trên nền tối</span></div>
+    <div class="card on-ink"><div class="art"><img src="logo/aot-logo-mono-f2a93b.svg" alt=""></div><span class="cap">Amber · trên nền Ink</span></div>
+    <div class="card"><div class="art"><img src="logo/aot-logo-app-icon.svg" alt=""></div><span class="cap">App icon</span></div>
+    <div class="card"><div class="art avatar"><img src="logo/aot-avatar-github-460.png" alt=""></div><span class="cap">Avatar GitHub (cắt tròn như GitHub)</span></div>
+    <div class="card"><div class="art"><img src="master/aot-favicon.svg" alt=""></div><span class="cap">Favicon · bản nét đậm</span></div>
+  </section>
+
+  <h2>Kích thước nhỏ</h2>
+  <section class="small">
+    <div class="card ladder">
+      <figure><img class="s64" src="master/aot-favicon.svg" alt=""><figcaption class="cap">64 px</figcaption></figure>
+      <figure><img class="s48" src="web/favicon-48.png" alt=""><figcaption class="cap">48 px</figcaption></figure>
+      <figure><img class="s32" src="web/favicon-32.png" alt=""><figcaption class="cap">32 px</figcaption></figure>
+      <figure><img class="s16" src="web/favicon-16.png" alt=""><figcaption class="cap">16 px</figcaption></figure>
+    </div>
+    <div class="card tabs">
+      <div class="browser">
+        <div class="strip">
+          <span class="tab"><img src="web/favicon.svg" alt="">AoT — aot.ap.vn</span>
+          <span class="tab inactive">GitHub</span>
+        </div>
+        <div class="bar">https://aot.ap.vn</div>
+      </div>
+      <span class="cap">Favicon trên tab trình duyệt (kích thước thật)</span>
+    </div>
+  </section>
+
+  <h2>Màu</h2>
+  <section class="swatches">
+    <div class="card sw"><div class="chip" style="background:#121417"></div><p><b>Ink</b> · #121417<br><span class="cap">RGB 18, 20, 23 · màu chính</span></p></div>
+    <div class="card sw"><div class="chip" style="background:#F2A93B"></div><p><b>Amber</b> · #F2A93B<br><span class="cap">RGB 242, 169, 59 · màu nhấn</span></p></div>
+    <div class="card sw"><div class="chip white"></div><p><b>Trắng</b> · #FFFFFF<br><span class="cap">RGB 255, 255, 255 · nền</span></p></div>
+  </section>
+
+  <h2>README trên GitHub</h2>
+  <section class="readme">
+    <div class="path">aot-labs / aot-hq · README.md</div>
+    <div class="body">
+      <img src="logo/aot-logo-white.svg" alt="AoT">
+      <h3>AoT</h3>
+      <p>Agent of Things — AI agents for the Internet of Things.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>
